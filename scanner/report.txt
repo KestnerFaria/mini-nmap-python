@@ -1,0 +1,5 @@
+Scan report for scanme.nmap.org
+Date: 2026-01-05 15:06:28.120750
+
+[OPEN] 22/tcp (SSH) | Banner: SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13
+[OPEN] 80/tcp (HTTP) | Banner: No banner
